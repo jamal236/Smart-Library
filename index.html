@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Library – Rak Buku Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Smart Library</h2>
+    <p class="subtitle">Rak Buku Digital Berbasis Web</p>
+
+    <!-- INPUT -->
+    <label>Judul Buku</label>
+    <input type="text" id="judul" placeholder="Masukkan judul buku">
+
+    <label>Nama Penulis</label>
+    <input type="text" id="penulis" placeholder="Masukkan nama penulis">
+
+    <!-- PROSES -->
+    <button onclick="tambahBuku()">Tambah ke Rak</button>
+
+    <!-- OUTPUT -->
+    <h3>Daftar Buku</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Judul Buku</th>
+                <th>Penulis</th>
+            </tr>
+        </thead>
+        <tbody id="daftarBuku">
+            <!-- Data buku akan muncul di sini -->
+        </tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
